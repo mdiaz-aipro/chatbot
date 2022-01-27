@@ -13,3 +13,4 @@
 2022-01-23T18:40:10 | Refactor API client module
 2022-01-25T19:44:35 | Add new intent patterns
 2022-01-25T19:20:53 | Improve response accuracy
+2022-01-27T09:51:20 | Improve fallback responses
