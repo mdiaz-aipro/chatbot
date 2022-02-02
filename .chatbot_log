@@ -17,3 +17,4 @@
 2022-01-29T10:13:58 | Fix response formatting issue
 2022-01-29T14:13:41 | Fix bug in user authentication
 2022-02-01T12:47:35 | Refactor API client module
+2022-02-02T18:27:57 | Add rate limiting to API
