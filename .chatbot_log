@@ -28,3 +28,4 @@
 2022-02-11T11:23:48 | Update README
 2022-02-12T18:20:31 | Fix intent recognition bug
 2022-02-15T12:56:36 | Refactor message parser
+2022-02-16T16:52:04 | Refactor API client module
