@@ -49,3 +49,4 @@
 2022-03-19T09:10:24 | Add chatbot response handler
 2022-03-19T15:16:59 | Optimize response time
 2022-03-24T12:18:13 | Improve response accuracy
+2022-03-25T14:03:03 | Add rate limiting to API
