@@ -56,3 +56,4 @@
 2022-03-28T15:42:37 | Fix response formatting issue
 2022-03-29T13:13:42 | Refactor dialogue manager
 2022-03-29T12:16:25 | Add error handling for API calls
+2022-04-01T16:20:59 | Add new conversation flow
