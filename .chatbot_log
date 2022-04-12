@@ -64,3 +64,4 @@
 2022-04-05T19:52:35 | Update API endpoints
 2022-04-06T11:16:07 | Update dependencies
 2022-04-10T13:18:38 | Optimize database queries
+2022-04-12T09:05:40 | Add caching layer
