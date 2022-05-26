@@ -98,3 +98,4 @@
 2022-05-18T19:19:14 | Fix typo in response templates
 2022-05-20T09:02:15 | Add conversation history feature
 2022-05-21T16:26:56 | Fix response formatting issue
+2022-05-26T15:15:09 | Add chatbot response handler
