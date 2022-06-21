@@ -119,3 +119,4 @@
 2022-06-15T16:58:08 | Update deployment scripts
 2022-06-16T15:37:36 | Fix intent recognition bug
 2022-06-21T11:03:16 | Add multi-language support
+2022-06-21T14:13:29 | Refactor dialogue manager
