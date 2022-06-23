@@ -121,3 +121,4 @@
 2022-06-21T11:03:16 | Add multi-language support
 2022-06-21T14:13:29 | Refactor dialogue manager
 2022-06-23T15:17:48 | Fix integration tests
+2022-06-23T13:53:05 | Add conversation history feature
