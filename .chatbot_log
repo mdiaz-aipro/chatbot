@@ -124,3 +124,4 @@
 2022-06-23T13:53:05 | Add conversation history feature
 2022-06-25T17:03:22 | Add new intent patterns
 2022-06-27T12:12:53 | Fix intent recognition bug
+2022-07-02T12:08:30 | Fix context handling
