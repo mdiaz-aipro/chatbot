@@ -194,3 +194,4 @@
 2022-09-28T17:09:24 | Fix typo in response templates
 2022-09-30T10:17:49 | Fix integration tests
 2022-10-01T17:17:52 | Add chatbot response handler
+2022-10-01T13:46:19 | Add rate limiting to API
