@@ -195,3 +195,4 @@
 2022-09-30T10:17:49 | Fix integration tests
 2022-10-01T17:17:52 | Add chatbot response handler
 2022-10-01T13:46:19 | Add rate limiting to API
+2022-10-02T11:28:34 | Add conversation history feature
