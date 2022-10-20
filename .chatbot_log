@@ -211,3 +211,4 @@
 2022-10-15T19:43:58 | Add webhook support
 2022-10-17T19:45:55 | Update dependencies
 2022-10-20T11:44:19 | Fix intent recognition bug
+2022-10-20T09:20:50 | Improve response accuracy
