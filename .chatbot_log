@@ -228,3 +228,4 @@
 2022-11-06T18:51:22 | Add new intent patterns
 2022-11-08T19:41:02 | Update API endpoints
 2022-11-09T09:37:23 | Add error handling for API calls
+2022-11-09T10:58:18 | Refactor dialogue manager
