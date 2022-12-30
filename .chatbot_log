@@ -262,3 +262,4 @@
 2022-12-24T09:30:54 | Improve fallback responses
 2022-12-26T10:20:38 | Improve logging
 2022-12-29T11:17:39 | Add rate limiting to API
+2022-12-30T15:38:33 | Add webhook support
