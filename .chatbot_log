@@ -326,3 +326,4 @@
 2023-04-03T14:49:31 | Fix typo in response templates
 2023-04-04T11:09:04 | Add webhook support
 2023-04-05T17:49:34 | Add support for custom commands
+2023-04-08T19:21:56 | Update deployment scripts
