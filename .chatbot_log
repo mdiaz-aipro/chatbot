@@ -333,3 +333,4 @@
 2023-04-18T12:23:43 | Fix response formatting issue
 2023-04-18T16:29:49 | Add webhook support
 2023-04-19T17:33:26 | Update README
+2023-04-19T12:51:38 | Add error handling for API calls
