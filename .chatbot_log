@@ -366,3 +366,4 @@
 2023-06-01T14:59:51 | Add support for custom commands
 2023-06-02T10:46:27 | Refactor message parser
 2023-06-02T15:38:52 | Add unit tests for chatbot core
+2023-06-03T14:06:05 | Refactor dialogue manager
