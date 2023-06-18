@@ -382,3 +382,4 @@
 2023-06-14T16:13:39 | Add webhook support
 2023-06-17T12:07:08 | Add new conversation flow
 2023-06-17T16:11:57 | Update configuration files
+2023-06-18T19:54:20 | Fix memory leak in chat session
