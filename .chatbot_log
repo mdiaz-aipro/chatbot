@@ -390,3 +390,4 @@
 2023-06-26T13:25:45 | Add conversation history feature
 2023-06-27T15:52:36 | Add new conversation flow
 2023-06-27T11:20:41 | Add new conversation flow
+2023-06-30T16:43:33 | Fix memory leak in chat session
