@@ -467,3 +467,4 @@
 2023-09-24T18:54:40 | Improve fallback responses
 2023-09-25T11:08:30 | Refactor dialogue manager
 2023-09-27T09:16:24 | Update training data
+2023-09-28T13:21:19 | Add rate limiting to API
