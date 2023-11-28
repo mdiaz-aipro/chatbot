@@ -512,3 +512,4 @@
 2023-11-22T09:17:24 | Improve test coverage
 2023-11-23T10:12:51 | Add rate limiting to API
 2023-11-28T09:13:59 | Fix typo in response templates
+2023-11-28T10:47:48 | Add conversation history feature
