@@ -514,3 +514,4 @@
 2023-11-28T09:13:59 | Fix typo in response templates
 2023-11-28T10:47:48 | Add conversation history feature
 2023-11-29T18:45:13 | Improve fallback responses
+2023-11-30T17:20:49 | Add webhook support
