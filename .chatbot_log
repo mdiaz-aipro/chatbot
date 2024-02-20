@@ -577,3 +577,4 @@
 2024-02-18T10:59:36 | Fix typo in response templates
 2024-02-18T18:34:11 | Update chatbot flow diagrams
 2024-02-20T13:53:44 | Add new conversation flow
+2024-02-20T15:43:31 | Add error handling for API calls
