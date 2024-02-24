@@ -581,3 +581,4 @@
 2024-02-22T12:16:42 | Improve logging
 2024-02-22T15:50:24 | Add new conversation flow
 2024-02-24T18:30:37 | Improve fallback responses
+2024-02-24T17:32:59 | Fix integration tests
