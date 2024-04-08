@@ -611,3 +611,4 @@
 2024-04-03T17:10:31 | Add webhook support
 2024-04-07T11:20:53 | Update configuration files
 2024-04-08T11:12:52 | Add multi-language support
+2024-04-08T17:32:41 | Fix bug in user authentication
