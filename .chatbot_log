@@ -721,3 +721,4 @@
 2024-09-12T19:27:11 | Fix memory leak in chat session
 2024-09-17T11:02:39 | Update deployment scripts
 2024-09-17T18:15:41 | Add webhook support
+2024-09-18T15:56:35 | Add conversation history feature
