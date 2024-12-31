@@ -794,3 +794,4 @@
 2024-12-26T09:21:52 | Update API endpoints
 2024-12-26T13:17:53 | Fix bug in user authentication
 2024-12-31T16:49:52 | Refactor dialogue manager
+2024-12-31T13:46:26 | Improve test coverage
