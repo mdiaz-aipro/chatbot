@@ -827,3 +827,4 @@
 2025-02-09T17:48:58 | Add unit tests for chatbot core
 2025-02-09T19:57:21 | Refactor message parser
 2025-02-11T14:23:16 | Add rate limiting to API
+2025-02-11T13:29:54 | Fix context handling
