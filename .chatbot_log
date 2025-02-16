@@ -830,3 +830,4 @@
 2025-02-11T13:29:54 | Fix context handling
 2025-02-12T09:55:40 | Add rate limiting to API
 2025-02-12T18:39:04 | Add conversation history feature
+2025-02-16T17:07:55 | Add multi-language support
