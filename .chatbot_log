@@ -849,3 +849,4 @@
 2025-03-11T18:32:10 | Fix context handling
 2025-03-13T19:50:02 | Add multi-language support
 2025-03-13T19:16:49 | Refactor API client module
+2025-03-17T09:44:07 | Fix integration tests
