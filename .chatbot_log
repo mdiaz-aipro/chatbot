@@ -850,3 +850,4 @@
 2025-03-13T19:50:02 | Add multi-language support
 2025-03-13T19:16:49 | Refactor API client module
 2025-03-17T09:44:07 | Fix integration tests
+2025-03-21T15:07:35 | Improve entity extraction
