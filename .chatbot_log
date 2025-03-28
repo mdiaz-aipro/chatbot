@@ -856,3 +856,4 @@
 2025-03-25T17:46:39 | Fix context handling
 2025-03-27T10:50:06 | Fix bug in user authentication
 2025-03-27T12:38:12 | Improve entity extraction
+2025-03-28T14:45:26 | Add webhook support
