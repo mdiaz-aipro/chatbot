@@ -918,3 +918,4 @@
 2025-06-13T12:32:50 | Add webhook support
 2025-06-13T19:03:59 | Add multi-language support
 2025-06-14T15:50:43 | Refactor dialogue manager
+2025-06-14T17:03:00 | Improve entity extraction
