@@ -917,3 +917,4 @@
 2025-06-08T14:52:28 | Update dependencies
 2025-06-13T12:32:50 | Add webhook support
 2025-06-13T19:03:59 | Add multi-language support
+2025-06-14T15:50:43 | Refactor dialogue manager
