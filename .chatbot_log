@@ -959,3 +959,4 @@
 2025-08-10T11:11:14 | Update deployment scripts
 2025-08-11T19:35:04 | Add webhook support
 2025-08-11T19:04:16 | Update dependencies
+2025-08-12T18:31:21 | Fix memory leak in chat session
