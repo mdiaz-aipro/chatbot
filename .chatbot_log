@@ -994,3 +994,4 @@
 2025-09-27T16:43:30 | Add conversation history feature
 2025-09-28T18:10:41 | Fix integration tests
 2025-09-29T11:40:32 | Update NLP model configuration
+2025-09-30T09:10:16 | Add unit tests for chatbot core
