@@ -998,3 +998,4 @@
 2025-10-05T18:36:40 | Fix intent recognition bug
 2025-10-05T19:52:18 | Refactor message parser
 2025-10-09T11:14:53 | Fix integration tests
+2025-10-09T18:09:50 | Add rate limiting to API
